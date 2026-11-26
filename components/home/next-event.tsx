@@ -10,13 +10,13 @@ import { SITE_URL } from "@/lib/seo"
  * Quando cambia l'evento, aggiornare questi campi insieme ai testi in messages/*.json (NextEvent).
  */
 export const NEXT_EVENT = {
-  url: "https://www.eventbrite.it/e/biglietti-workshop-tribe-bitcoin-per-la-tua-startup-pagamenti-e-modelli-di-business-2004243878393?aff=odcleoeventsincollection",
-  poster: "/event/tribe-bitcoin-startup-workshop.jpg",
-  posterAspect: "4 / 5", // proporzioni della locandina (larghezza / altezza)
-  startDate: "2026-11-25T18:00:00+01:00",
-  endDate: "2026-11-25T20:00:00+01:00",
+  url: "https://luma.com/dq5imfo3",
+  poster: "/event/blockstream-in-turin.png",
+  posterAspect: "1 / 1", // proporzioni della locandina (larghezza / altezza)
+  startDate: "2026-12-03T18:30:00+01:00",
+  endDate: "2026-12-03T20:30:00+01:00",
   inLanguage: "it",
-  performer: "Filippo Farenga",
+  performer: "Valerio Vaccaro",
   streetAddress: "Via Pietro Micca 21",
   postalCode: "10121",
 }
@@ -112,7 +112,7 @@ export function NextEvent() {
               <ul className="space-y-3">
                 {details.map(({ icon: Icon, title, subtitle }, i) => (
                   <Reveal as="li" key={title} delay={200 + i * 90}>
-                    <div className="group flex items-center gap-4 rounded-2xl border border-border bg-gray-50/70 p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-bitcoin-blue/40 hover:shadow-lg hover:shadow-bitcoin-blue/10 dark:bg-card/60">
+                    <div className="group flex items-center gap-4">
                       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-bitcoin-blue-light to-bitcoin-blue-dark text-white shadow-md shadow-bitcoin-blue/30 transition-transform group-hover:scale-110">
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </div>
