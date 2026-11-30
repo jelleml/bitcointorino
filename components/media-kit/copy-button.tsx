@@ -30,15 +30,15 @@ export function CopyButton({ value, label, copiedLabel, className }: CopyButtonP
       onClick={handleCopy}
       title={copied ? copiedLabel : label}
       className={cn(
-        "inline-flex items-center justify-center rounded-md p-2 hover:text-bitcoin-blue transition-colors",
+        "group inline-flex items-center justify-center rounded-md p-2 hover:text-bitcoin-blue transition-colors",
         copied && "text-bitcoin-blue",
         className
       )}
     >
       {copied ? (
-        <Check className="h-4 w-4" aria-hidden="true" />
+        <Check className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
       ) : (
-        <Copy className="h-4 w-4" aria-hidden="true" />
+        <Copy className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
       )}
       <span className="sr-only" aria-live="polite">{copied ? copiedLabel : label}</span>
     </button>
