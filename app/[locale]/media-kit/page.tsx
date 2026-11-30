@@ -271,7 +271,7 @@ export default function MediaKitPage({ params: { locale } }: { params: { locale:
                       value={color.hex}
                       label={t('copyHex')}
                       copiedLabel={t('copied')}
-                      className="absolute top-3 right-3 bg-transparent border border-current text-current opacity-70 hover:opacity-100 hover:border-current hover:text-current"
+                      className="absolute top-3 right-3 bg-transparent text-current opacity-70 hover:opacity-100 hover:text-current"
                     />
                   </div>
                   <div className="p-4">
@@ -357,7 +357,7 @@ export default function MediaKitPage({ params: { locale } }: { params: { locale:
                       value={handle}
                       label={t('copy')}
                       copiedLabel={t('copied')}
-                      className="shrink-0 rounded-full border p-2"
+                      className="shrink-0 rounded-full p-2"
                     />
                   </div>
                 </li>

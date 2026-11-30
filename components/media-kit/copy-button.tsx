@@ -30,8 +30,8 @@ export function CopyButton({ value, label, copiedLabel, className }: CopyButtonP
       onClick={handleCopy}
       title={copied ? copiedLabel : label}
       className={cn(
-        "inline-flex items-center justify-center rounded-md border-2 border-border p-2 hover:border-bitcoin-blue hover:text-bitcoin-blue transition-colors",
-        copied && "border-bitcoin-blue text-bitcoin-blue",
+        "inline-flex items-center justify-center rounded-md p-2 hover:text-bitcoin-blue transition-colors",
+        copied && "text-bitcoin-blue",
         className
       )}
     >

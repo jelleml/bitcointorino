@@ -219,7 +219,7 @@ export default function SportelloPage({ params: { locale } }: { params: { locale
             value={SPORTELLO_EMAIL}
             label={t('contact.copy')}
             copiedLabel={t('contact.copied')}
-            className="rounded-full border border-white/25 p-1.5 text-white/60 hover:border-white hover:text-white"
+            className="rounded-full p-1.5 text-white/60 hover:text-white"
           />
         </div>
 
