@@ -36,6 +36,7 @@ export function Partners() {
     { name: "BitVault", logo: "/partners/logo-bitvault.svg", height: 40, invertDark: true, href: "https://www.bitvault.sv/" },
     { name: "SatsList", logo: "/partners/logo-satslist.svg", darkLogo: "/partners/logo-satslist-dark.svg", height: 80, href: "https://satslist.shop/" },
     { name: "Bull Bitcoin", logo: "/partners/logo-bullbitcoin.svg", height: 80, href: "https://www.bullbitcoin.com/" },
+    { name: "Bringin", logo: "/partners/logo-bringin.svg?v=2", height: 80, href: "https://bringin.app/" },
   ]
 
   const trackRef = useRef<HTMLDivElement>(null)
